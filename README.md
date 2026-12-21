@@ -2,9 +2,9 @@
 
 <img src="./assets/cybersecurity-banner.svg" alt="Hours IQ Hub cybersecurity banner" width="100%" />
 
-# hoursiq-hub
+# Ahmed Hazeem Aziz
 
-### Cybersecurity · Programming · Technology
+### AI · Cybersecurity · Software Development · Linux · Networking
 
 <p>
   <a href="https://github.com/hoursiq-hub"><img src="https://img.shields.io/badge/GitHub-08111F?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub" /></a>
@@ -18,9 +18,14 @@
 
 ---
 
+## Projects
+
+- [Campus Shield | درع الجامعة](projects/campus-shield) — Flutter app with short digital-safety lessons, a quiz, and a checklist in Iraqi Arabic.
+- [TC Business Lite](projects/business-lite) — Python and SQLite prototype for inventory and sales in Iraqi dinars.
+
 ## About
 
-A technical space focused on practical programming, cybersecurity, automation, and open-source learning.
+I’m a Cybersecurity Sciences student in Basra, Iraq. I build projects to learn how AI agents, software, networks, and Linux systems work, and how to secure them.
 
 The goal is simple: build useful tools, understand how systems work, and make digital projects more secure.
 
