@@ -18,6 +18,12 @@
 
 ---
 
+## معرض الأعمال | Project showcase
+
+تجد صفحات الأعمال بالعربي والإنجليزي داخل مجلد `showcase`، وكل مشروع بصفحة مستقلة تحمل اسمي.
+
+The `showcase` folder contains individual project descriptions in Arabic and English, credited to Ahmed Hazeem Aziz.
+
 ## Projects
 
 - [Campus Shield | درع الجامعة](projects/campus-shield) — Flutter app with short digital-safety lessons, a quiz, and a checklist in Iraqi Arabic.
